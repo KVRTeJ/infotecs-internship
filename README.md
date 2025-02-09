@@ -1,6 +1,6 @@
 # infotecs-internship - Go reconstruction
 
-[Original revision](https://github.com/KVRTeJ/infotecs-internship/commit/61186cdd1a846b797e69c094a3963d5a14c00a93)
+[Original revision](https://github.com/KVRTeJ/infotecs-internship/commit/6514a799ae3a61a83b11adbc4f87ceaceafaf55d)
 
 The author date is the original revision date. This later reconstruction approximates intermediate states.
 Qt and C++ implementation details are omitted. Some revisions share the same Go implementation.
